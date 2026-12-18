@@ -1,34 +1,21 @@
 /* ── App-level tweaks ───────────────────────────── */
-/* Design tokens are in minimal.css — this file only adds subtle animations */
+/* Design tokens are in minimal.css — this file only adds subtle page transitions */
 
 html, body {
   height: 100%;
   overflow-y: auto;
 }
 
-/* Subtle floating animation for section titles */
-@keyframes floatY {
-  0%   { transform: translateY(0); }
-  50%  { transform: translateY(-3px); }
-  100% { transform: translateY(0); }
-}
-
-.section-title {
-  animation: floatY 8s ease-in-out infinite;
-}
-
-/* Page transition */
 .app-content > * {
-  animation: fadeSlideIn 0.35s ease-out;
+  animation: fadeIn 0.28s ease-out;
 }
 
-@keyframes fadeSlideIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .section-title,
   .app-content > * {
     animation: none !important;
     transition: none !important;

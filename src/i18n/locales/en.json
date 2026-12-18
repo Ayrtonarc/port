@@ -1,0 +1,421 @@
+{
+  "nav": {
+    "goHome": "Go to home",
+    "brandMark": "PORTFOLIO",
+    "brandName": "Ayrton Santos",
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact",
+    "mainNav": "Main navigation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "switchTo": "ES",
+    "switchLabel": "Switch language to Spanish"
+  },
+  "footer": {
+    "eyebrow": "Available for select collaborations",
+    "text": "Applied AI, backend and product design with technical judgment.",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "© {{year}} Ayrton Santos."
+  },
+  "common": {
+    "loading": "Loading…",
+    "openProject": "Open project",
+    "comingSoon": "Coming soon",
+    "stack": "Stack",
+    "value": "Value"
+  },
+  "errorBoundary": {
+    "message": "Something went wrong while loading this section.",
+    "reload": "Reload"
+  },
+  "home": {
+    "eyebrow": "Ayrton Santos · AI Engineer · Backend Developer",
+    "title": "I build AI products and backend systems that work.",
+    "lead": "I turn technical ideas into useful products through applied AI, solid backend engineering and pragmatic UX.",
+    "ctaTalk": "Let's talk",
+    "ctaProjects": "View projects",
+    "stats": {
+      "specialtyLabel": "Specialty",
+      "specialtyValue": "AI + backend",
+      "focusLabel": "Focus",
+      "focusValue": "Clarity and rigor",
+      "modeLabel": "Working style",
+      "modeValue": "Product + production"
+    },
+    "noteLabel": "Right now",
+    "noteText": "Building practical AI products, with a focus on validation, maintainability and real adoption.",
+    "imageAlt": "Featured visual project",
+    "focus": {
+      "eyebrow": "What I bring",
+      "title": "From a technical idea to a working product",
+      "caption": "Three complementary disciplines that turn prototypes into reliable, understandable systems.",
+      "items": [
+        {
+          "title": "Applied AI",
+          "description": "Computer vision and classification, from dataset design to validation and deployment."
+        },
+        {
+          "title": "Robust backend",
+          "description": "Clear APIs and data models built for traceability, maintenance and growth."
+        },
+        {
+          "title": "Usable product",
+          "description": "Focused interfaces and pragmatic decisions that help real users complete real tasks."
+        }
+      ]
+    },
+    "skills": {
+      "eyebrow": "Capabilities",
+      "title": "Skills that are already production-ready",
+      "groups": [
+        {
+          "title": "Artificial Intelligence",
+          "items": [
+            "Deep Learning with PyTorch",
+            "Medical image processing (MRI)",
+            "Custom dataset design",
+            "Clinical data preprocessing (CDR)",
+            "Evaluation with clinical metrics",
+            "Log automation with pandas",
+            "GPU training with CUDA"
+          ]
+        },
+        {
+          "title": "Web Development",
+          "items": [
+            "Node.js and Express",
+            "GraphQL and Apollo Server",
+            "Sequelize ORM and PostgreSQL",
+            "Git and GitHub",
+            "Docker and Linux environments",
+            "Agile methodologies",
+            "Maintenance and observability",
+            "Service-oriented architectures"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "title": "Cases that mix data, product and technical judgment",
+      "seeAll": "See all"
+    },
+    "cta": {
+      "eyebrow": "Services",
+      "title": "I accompany you from technical diagnosis to functional delivery.",
+      "highlights": [
+        "Design and build of technical MVPs",
+        "Data flow automation and optimization",
+        "Integration of AI models into real products",
+        "Technical support, maintenance and continuous improvement"
+      ],
+      "explore": "Explore services",
+      "profile": "View profile",
+      "marker": "Collaboration / 03",
+      "talk": "Let's talk"
+    },
+    "cover": {
+      "aria": "Selected projects",
+      "metaLeft": "Ayrton Santos / Portfolio",
+      "metaRight": "Edition 2026",
+      "selected": "Selected project",
+      "viewProject": "View project",
+      "previous": "Previous",
+      "next": "Next",
+      "pause": "Pause",
+      "play": "Play",
+      "prevLabel": "Previous project",
+      "nextLabel": "Next project",
+      "pauseLabel": "Pause slideshow",
+      "playLabel": "Resume slideshow",
+      "heroName": "Ayrton Santos"
+    },
+    "manifesto": {
+      "marker": "Manifesto / 01",
+      "profile": "View my profile",
+      "roles": "Ayrton Santos / AI Engineer / Backend Developer"
+    },
+    "collection": {
+      "topLeft": "The collection",
+      "topRight": "Applied AI / Backend / Product",
+      "heading": "Selected\nwork",
+      "side": "Real cases\nwith technical judgment",
+      "indexLink": "Full index",
+      "aboutLink": "About me",
+      "allLink": "View all projects",
+      "servicesLink": "Explore services",
+      "contactLink": "Let's talk",
+      "explore": "Explore project",
+      "projectLabel": "Project",
+      "disciplineLabel": "Discipline",
+      "stackLabel": "Stack",
+      "footerLeft": "{{projects}} projects · {{pubs}} publication",
+      "footerRight": "Edition 2026",
+      "notes": {
+        "ai": {
+          "copy": "From dataset\nto validation.",
+          "marker": "01 / Applied AI"
+        },
+        "backend": {
+          "copy": "Systems that\ncan be maintained.",
+          "marker": "02 / Backend"
+        }
+      },
+      "cta": {
+        "kicker": "Shall we work together?",
+        "title": "Let's talk ↗",
+        "note": "Applied AI / Backend / Product"
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Profile",
+    "title": "Engineering driven by product, applied research and sober execution.",
+    "lead": "My profile combines artificial intelligence, backend and operational experience. I'm interested in building systems that can be used, maintained and scaled without unnecessary noise.",
+    "photoAlt": "Portrait of Ayrton Santos",
+    "metrics": [
+      {
+        "value": "+3",
+        "label": "years blending AI, backend and support"
+      },
+      {
+        "value": "10+",
+        "label": "academic and applied projects"
+      },
+      {
+        "value": "End-to-end",
+        "label": "from idea to deployment"
+      }
+    ],
+    "summaryKicker": "Summary",
+    "summary": [
+      "I'm an ICT engineer focused on artificial intelligence and web systems. I design models and services prepared for production, with attention to quality, readability and traceability.",
+      "I come from a useful mix: applied research, backend development and years of technical support. That lets me ground solutions that work not only in a demo, but also in real operation."
+    ],
+    "tags": [
+      "Python and PyTorch",
+      "Node.js, Express and GraphQL",
+      "PostgreSQL and Sequelize",
+      "Docker and Linux",
+      "Validation and deployment pipelines"
+    ],
+    "contact": "Get in touch",
+    "viewProjects": "View projects",
+    "principlesKicker": "How I work",
+    "principles": [
+      "Structured thinking and problem solving.",
+      "Clear communication between business, design and development.",
+      "Interest in traceability and maintainability of code.",
+      "Ability to move between support, product and backend."
+    ],
+    "timelineEyebrow": "Experience",
+    "timelineTitle": "Recent timeline",
+    "timeline": [
+      {
+        "period": "2026 — Present",
+        "title": "Neeucom",
+        "detail": "Founder and developer",
+        "description": "Community social network. End-to-end product design and development, from backend architecture to user experience."
+      },
+      {
+        "period": "2026 — Present",
+        "title": "PhD in Computer Science",
+        "detail": "Doctoral research",
+        "description": "Advanced research in computer science focused on artificial intelligence and clinical systems."
+      },
+      {
+        "period": "2026 — Present",
+        "title": "Hospital IT Support",
+        "detail": "IT, platform and software support",
+        "description": "IT support for a hospital covering clinical and management platforms and software, as well as diagnostic tools. Collaboration with an international team on clinical and operational metric calculation."
+      },
+      {
+        "period": "2023 — 2025",
+        "title": "Postgraduate studies",
+        "detail": "Research in Alzheimer's detection",
+        "description": "Development of neural networks and validation pipelines for clinical projects."
+      },
+      {
+        "period": "2022",
+        "title": "Plaeto",
+        "detail": "Backend developer",
+        "description": "System optimization, deployments and monitoring."
+      },
+      {
+        "period": "2016 — 2022",
+        "title": "Technical support",
+        "detail": "Field technician and customer service",
+        "description": "Incident resolution, maintenance and infrastructure support."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Projects where the technical side connects with a concrete use case.",
+    "lead": "A brief selection of work in machine learning, computer vision and decision-support systems. Each project aims to solve a specific problem without unnecessary decoration.",
+    "metrics": [
+      {
+        "value": "3",
+        "label": "visible and documented cases"
+      },
+      {
+        "value": "Applied AI",
+        "label": "classification, detection and scoring"
+      },
+      {
+        "value": "Clear deliverables",
+        "label": "reproducible code and focus on usefulness"
+      }
+    ],
+    "items": [
+      {
+        "id": "neeucom",
+        "title": "Neeucom",
+        "description": "A community social network to connect local communities and give them their own space to organize and grow.",
+        "url": "https://neeucom.com",
+        "icon": "social",
+        "category": "Startup · Social network",
+        "stack": "React · Node.js · PostgreSQL",
+        "result": "Founder and developer of the product.",
+        "featured": true,
+        "badge": "Startup · Founder",
+        "focus": "Product / Community"
+      },
+      {
+        "id": 1,
+        "title": "Broken hen egg classifier",
+        "description": "Deep learning model to classify damaged eggs through computer vision.",
+        "url": "https://colab.research.google.com/drive/1Rf2tYcdXEOAkMZA-PZ8eL40jFOctSfhv?usp=sharing#scrollTo=K2q7uDw5tOTA",
+        "icon": "vision",
+        "category": "Computer Vision",
+        "stack": "PyTorch · CNN · Data curation",
+        "result": "Speeds up visual inspection in controlled scenarios.",
+        "focus": "Dataset / Vision"
+      },
+      {
+        "id": 2,
+        "title": "Credit card fraud detection",
+        "description": "Machine learning-based system to identify fraudulent transactions in real time.",
+        "url": "https://colab.research.google.com/drive/1oj1xRZqEOqW0yT6iwctvKR_n6SYrn8BG?usp=sharing",
+        "icon": "fraud",
+        "category": "Risk Analytics",
+        "stack": "Python · Supervised classification · Metrics",
+        "result": "Prioritization of anomalous events with better risk reading.",
+        "focus": "Risk / Metrics"
+      },
+      {
+        "id": 3,
+        "title": "Traffic sign detection",
+        "description": "Traffic sign classification model using convolutional neural networks.",
+        "url": "https://colab.research.google.com/drive/1z3fXWqwhhKVYUEGnFbrywEIokPxOucFl?usp=sharing",
+        "icon": "traffic",
+        "category": "Perception",
+        "stack": "CNN · Multi-category classification · Validation",
+        "result": "A solid base for visual assistance systems.",
+        "focus": "Perception / Validation"
+      }
+    ],
+    "pubEyebrow": "Publications",
+    "pubTitle": "Selected publications",
+    "pubCta": "View profile on Google Scholar",
+    "pubItems": [
+      "Santos, A., Gonzalez, C. I., & Garcia, M. (2026). Multimodal Deep Learning Fusion Strategies for Alzheimer's Disease Classification. Computación y Sistemas, 30(1). DOI: 10.13053/cys-30-1-6316"
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Technical support and development with a simple logic: solve well before promising too much.",
+    "lead": "I work with teams, products or ideas that need engineering judgment, orderly execution and a more polished final experience.",
+    "kicker": "Service",
+    "items": [
+      {
+        "title": "Technical development for AI-based products",
+        "description": "I ground ideas with machine learning or computer vision into solutions that can be deployed and maintained without friction.",
+        "deliverables": [
+          "Initial technical design and scope validation",
+          "Functional prototypes and proofs of concept",
+          "Integration with existing backend or flows"
+        ]
+      },
+      {
+        "title": "Computer equipment maintenance",
+        "description": "Diagnosis, repair, upgrade and support for equipment with a preventive approach and operational continuity.",
+        "deliverables": [
+          "Preventive and corrective maintenance",
+          "Performance optimization and backups",
+          "Remote or on-site support as needed"
+        ]
+      },
+      {
+        "title": "Backend and APIs for growing products",
+        "description": "I design services, databases and APIs built so the product can evolve without losing order.",
+        "deliverables": [
+          "Backend architecture and endpoints",
+          "Data persistence and initial modeling",
+          "Basic monitoring and continuous improvement"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "If your project requires technical judgment and clean execution, let's talk.",
+    "lead": "I'm available for collaborations in applied AI, backend, product optimization and technical guidance.",
+    "methods": [
+      {
+        "label": "Direct",
+        "title": "Email",
+        "description": "For collaborations, product proposals or specific technical questions.",
+        "link": "mailto:ayrtonarc@gmail.com",
+        "linkText": "ayrtonarc@gmail.com"
+      },
+      {
+        "label": "Repositories",
+        "title": "GitHub",
+        "description": "Code, experiments and public progress.",
+        "link": "https://github.com/ayrtonarc",
+        "linkText": "GitHub"
+      },
+      {
+        "label": "Networking",
+        "title": "LinkedIn",
+        "description": "Professional profile and networking contact.",
+        "link": "https://www.linkedin.com/in/ayrton-santosa",
+        "linkText": "LinkedIn"
+      },
+      {
+        "label": "Writing",
+        "title": "Medium",
+        "description": "Articles and notes on technology, product and development.",
+        "link": "https://medium.com/@ayrtonsantosc",
+        "linkText": "Medium"
+      },
+      {
+        "label": "Research",
+        "title": "Google Scholar",
+        "description": "Publications, citations and academic research index.",
+        "link": "https://scholar.google.com/citations?user=acVEMW4AAAAJ&hl=en",
+        "linkText": "Google Scholar"
+      },
+      {
+        "label": "Videos",
+        "title": "YouTube",
+        "description": "Video content on technology, projects and development.",
+        "link": "https://www.youtube.com/@NUC-c7x",
+        "linkText": "YouTube"
+      }
+    ],
+    "asideKicker": "How we can collaborate",
+    "asideItems": [
+      "Initial technical diagnosis and scope definition.",
+      "Proposals oriented to value, not gratuitous complexity.",
+      "Clear communication about timelines, risks and next steps."
+    ],
+    "sendEmail": "Send email"
+  }
+}

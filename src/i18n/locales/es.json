@@ -1,0 +1,421 @@
+{
+  "nav": {
+    "goHome": "Ir al inicio",
+    "brandMark": "PORTFOLIO",
+    "brandName": "Ayrton Santos",
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "mainNav": "Navegación principal",
+    "menuOpen": "Abrir menú",
+    "menuClose": "Cerrar menú",
+    "switchTo": "EN",
+    "switchLabel": "Cambiar idioma a inglés"
+  },
+  "footer": {
+    "eyebrow": "Disponible para colaboraciones selectas",
+    "text": "IA aplicada, backend y diseño de producto con criterio técnico.",
+    "projects": "Proyectos",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "rights": "© {{year}} Ayrton Santos."
+  },
+  "common": {
+    "loading": "Cargando…",
+    "openProject": "Abrir proyecto",
+    "comingSoon": "Próximamente",
+    "stack": "Stack",
+    "value": "Valor"
+  },
+  "errorBoundary": {
+    "message": "Algo salió mal al cargar esta sección.",
+    "reload": "Recargar"
+  },
+  "home": {
+    "eyebrow": "Ayrton Santos · AI Engineer · Backend Developer",
+    "title": "Construyo productos de IA y sistemas backend que funcionan.",
+    "lead": "Convierto ideas técnicas en productos útiles mediante IA aplicada, backend sólido y UX pragmática.",
+    "ctaTalk": "Hablemos",
+    "ctaProjects": "Ver proyectos",
+    "stats": {
+      "specialtyLabel": "Especialidad",
+      "specialtyValue": "IA + backend",
+      "focusLabel": "Enfoque",
+      "focusValue": "Claridad y rigor",
+      "modeLabel": "Modo de trabajo",
+      "modeValue": "Producto + producción"
+    },
+    "noteLabel": "Ahora mismo",
+    "noteText": "Construyendo productos de IA prácticos, con foco en validación, mantenibilidad y adopción real.",
+    "imageAlt": "Proyecto visual de portada",
+    "focus": {
+      "eyebrow": "Qué aporto",
+      "title": "De una idea técnica a un producto funcional",
+      "caption": "Tres disciplinas complementarias que convierten prototipos en sistemas fiables y entendibles.",
+      "items": [
+        {
+          "title": "IA aplicada",
+          "description": "Visión por computadora y clasificación, desde el diseño del dataset hasta la validación y el despliegue."
+        },
+        {
+          "title": "Backend robusto",
+          "description": "APIs y modelos de datos claros, preparados para trazabilidad, mantenimiento y crecimiento."
+        },
+        {
+          "title": "Producto utilizable",
+          "description": "Interfaces enfocadas y decisiones pragmáticas que ayudan a usuarios reales a completar tareas reales."
+        }
+      ]
+    },
+    "skills": {
+      "eyebrow": "Capacidades",
+      "title": "Habilidades que ya están listas para producción",
+      "groups": [
+        {
+          "title": "Inteligencia Artificial",
+          "items": [
+            "Deep Learning con PyTorch",
+            "Procesamiento de imágenes médicas (MRI)",
+            "Diseño de datasets personalizados",
+            "Preprocesamiento de datos clínicos (CDR)",
+            "Evaluación con métricas clínicas",
+            "Automatización de logs con pandas",
+            "Entrenamiento en GPU con CUDA"
+          ]
+        },
+        {
+          "title": "Desarrollo Web",
+          "items": [
+            "Node.js y Express",
+            "GraphQL y Apollo Server",
+            "Sequelize ORM y PostgreSQL",
+            "Git y GitHub",
+            "Docker y entornos Linux",
+            "Metodologías ágiles",
+            "Mantenimiento y observabilidad",
+            "Arquitecturas orientadas a servicio"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Trabajo seleccionado",
+      "title": "Casos que mezclan datos, producto y criterio técnico",
+      "seeAll": "Ver todos"
+    },
+    "cta": {
+      "eyebrow": "Servicios",
+      "title": "Acompaño desde el diagnóstico técnico hasta la entrega funcional.",
+      "highlights": [
+        "Diseño y construcción de MVPs técnicos",
+        "Automatización y optimización de flujos de datos",
+        "Integración de modelos de IA a productos reales",
+        "Soporte técnico, mantenimiento y mejora continua"
+      ],
+      "explore": "Explorar servicios",
+      "profile": "Conocer perfil",
+      "marker": "Colaboración / 03",
+      "talk": "Hablemos"
+    },
+    "cover": {
+      "aria": "Proyectos seleccionados",
+      "metaLeft": "Ayrton Santos / Portafolio",
+      "metaRight": "Edición 2026",
+      "selected": "Proyecto seleccionado",
+      "viewProject": "Ver proyecto",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "pause": "Pausar",
+      "play": "Reproducir",
+      "prevLabel": "Proyecto anterior",
+      "nextLabel": "Proyecto siguiente",
+      "pauseLabel": "Pausar presentación",
+      "playLabel": "Reanudar presentación",
+      "heroName": "Ayrton Santos"
+    },
+    "manifesto": {
+      "marker": "Manifiesto / 01",
+      "profile": "Conoce mi perfil",
+      "roles": "Ayrton Santos / AI Engineer / Backend Developer"
+    },
+    "collection": {
+      "topLeft": "La colección",
+      "topRight": "IA aplicada / Backend / Producto",
+      "heading": "Trabajo\nseleccionado",
+      "side": "Casos reales\ncon criterio técnico",
+      "indexLink": "Índice completo",
+      "aboutLink": "Sobre mí",
+      "allLink": "Ver todos los proyectos",
+      "servicesLink": "Explorar servicios",
+      "contactLink": "Hablemos",
+      "explore": "Explorar proyecto",
+      "projectLabel": "Proyecto",
+      "disciplineLabel": "Disciplina",
+      "stackLabel": "Stack",
+      "footerLeft": "{{projects}} proyectos · {{pubs}} publicación",
+      "footerRight": "Edición 2026",
+      "notes": {
+        "ai": {
+          "copy": "Del dataset\na la validación.",
+          "marker": "01 / IA aplicada"
+        },
+        "backend": {
+          "copy": "Sistemas que\nse pueden mantener.",
+          "marker": "02 / Backend"
+        }
+      },
+      "cta": {
+        "kicker": "¿Trabajamos juntos?",
+        "title": "Hablemos ↗",
+        "note": "IA aplicada / Backend / Producto"
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Perfil",
+    "title": "Ingeniería orientada a producto, investigación aplicada y ejecución sobria.",
+    "lead": "Mi perfil combina inteligencia artificial, backend y experiencia operativa. Me interesa construir sistemas que se puedan usar, mantener y escalar sin ruido innecesario.",
+    "photoAlt": "Retrato de Ayrton Santos",
+    "metrics": [
+      {
+        "value": "+3",
+        "label": "años mezclando IA, backend y soporte"
+      },
+      {
+        "value": "10+",
+        "label": "proyectos académicos y aplicados"
+      },
+      {
+        "value": "End-to-end",
+        "label": "de la idea al despliegue"
+      }
+    ],
+    "summaryKicker": "Resumen",
+    "summary": [
+      "Soy ingeniero en TICs con foco en inteligencia artificial y sistemas web. Diseño modelos y servicios preparados para producción con atención por la calidad, la legibilidad y la trazabilidad.",
+      "Vengo de una mezcla útil: investigación aplicada, desarrollo backend y años de soporte técnico. Eso me permite aterrizar soluciones que no sólo funcionan en demo, sino también en operación real."
+    ],
+    "tags": [
+      "Python y PyTorch",
+      "Node.js, Express y GraphQL",
+      "PostgreSQL y Sequelize",
+      "Docker y Linux",
+      "Pipelines de validación y despliegue"
+    ],
+    "contact": "Contactar",
+    "viewProjects": "Ver proyectos",
+    "principlesKicker": "Forma de trabajo",
+    "principles": [
+      "Pensamiento estructurado y resolución de problemas.",
+      "Comunicación clara entre negocio, diseño y desarrollo.",
+      "Interés por la trazabilidad y la mantenibilidad del código.",
+      "Capacidad para moverme entre soporte, producto y backend."
+    ],
+    "timelineEyebrow": "Experiencia",
+    "timelineTitle": "Cronología reciente",
+    "timeline": [
+      {
+        "period": "2026 — Presente",
+        "title": "Neeucom",
+        "detail": "Fundador y desarrollador",
+        "description": "Red social comunitaria. Diseño y desarrollo del producto de extremo a extremo, desde la arquitectura backend hasta la experiencia de usuario."
+      },
+      {
+        "period": "2026 — Presente",
+        "title": "Doctorado en Ciencias de la Computación",
+        "detail": "Investigación doctoral",
+        "description": "Investigación avanzada en ciencias de la computación con foco en inteligencia artificial y sistemas clínicos."
+      },
+      {
+        "period": "2026 — Presente",
+        "title": "IT Support Hospitalario",
+        "detail": "Soporte TI, plataformas y software",
+        "description": "Soporte IT a un hospital que abarca plataformas y software clínico y de gestión, además de herramientas de diagnóstico. Colaboración con un equipo internacional para el cálculo de métricas clínicas y operativas."
+      },
+      {
+        "period": "2023 — 2025",
+        "title": "Posgrado",
+        "detail": "Investigación en detección de Alzheimer",
+        "description": "Desarrollo de redes neuronales y pipelines de validación para proyectos clínicos."
+      },
+      {
+        "period": "2022",
+        "title": "Plaeto",
+        "detail": "Desarrollador back-end",
+        "description": "Optimización de sistemas, despliegues y monitorización."
+      },
+      {
+        "period": "2016 — 2022",
+        "title": "Soporte técnico",
+        "detail": "Técnico de campo y atención al cliente",
+        "description": "Resolución de incidencias, mantenimiento y soporte de infraestructuras."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Portafolio",
+    "title": "Proyectos donde la técnica se conecta con un caso de uso concreto.",
+    "lead": "Selección breve de trabajo en machine learning, visión por computadora y sistemas de apoyo a decisiones. Cada proyecto busca resolver un problema específico sin adornos innecesarios.",
+    "metrics": [
+      {
+        "value": "3",
+        "label": "casos visibles y documentados"
+      },
+      {
+        "value": "IA aplicada",
+        "label": "clasificación, detección y scoring"
+      },
+      {
+        "value": "Entregables claros",
+        "label": "código reproducible y foco en utilidad"
+      }
+    ],
+    "items": [
+      {
+        "id": "neeucom",
+        "title": "Neeucom",
+        "description": "Red social comunitaria para conectar comunidades locales y darles un espacio propio para organizarse y crecer.",
+        "url": "https://neeucom.com",
+        "icon": "social",
+        "category": "Startup · Red social",
+        "stack": "React · Node.js · PostgreSQL",
+        "result": "Fundador y desarrollador del producto.",
+        "featured": true,
+        "badge": "Startup · Fundador",
+        "focus": "Producto / Comunidad"
+      },
+      {
+        "id": 1,
+        "title": "Clasificador de huevos de gallina quebrados",
+        "description": "Modelo de aprendizaje profundo para clasificar huevos dañados mediante visión por computadora.",
+        "url": "https://colab.research.google.com/drive/1Rf2tYcdXEOAkMZA-PZ8eL40jFOctSfhv?usp=sharing#scrollTo=K2q7uDw5tOTA",
+        "icon": "vision",
+        "category": "Computer Vision",
+        "stack": "PyTorch · CNN · Curación de datos",
+        "result": "Acelera inspección visual en escenarios controlados.",
+        "focus": "Dataset / Visión"
+      },
+      {
+        "id": 2,
+        "title": "Detección de fraudes en tarjetas de crédito",
+        "description": "Sistema basado en machine learning para identificar transacciones fraudulentas en tiempo real.",
+        "url": "https://colab.research.google.com/drive/1oj1xRZqEOqW0yT6iwctvKR_n6SYrn8BG?usp=sharing",
+        "icon": "fraud",
+        "category": "Risk Analytics",
+        "stack": "Python · Clasificación supervisada · Métricas",
+        "result": "Priorización de eventos anómalos con mejor lectura de riesgo.",
+        "focus": "Riesgo / Métricas"
+      },
+      {
+        "id": 3,
+        "title": "Detección de señales de tránsito",
+        "description": "Modelo de clasificación de señales de tránsito utilizando redes neuronales convolucionales.",
+        "url": "https://colab.research.google.com/drive/1z3fXWqwhhKVYUEGnFbrywEIokPxOucFl?usp=sharing",
+        "icon": "traffic",
+        "category": "Perception",
+        "stack": "CNN · Clasificación multicategoría · Validación",
+        "result": "Base sólida para sistemas de asistencia visual.",
+        "focus": "Percepción / Validación"
+      }
+    ],
+    "pubEyebrow": "Publicaciones",
+    "pubTitle": "Publicaciones seleccionadas",
+    "pubCta": "Ver perfil en Google Scholar",
+    "pubItems": [
+      "Santos, A., Gonzalez, C. I., & Garcia, M. (2026). Multimodal Deep Learning Fusion Strategies for Alzheimer's Disease Classification. Computación y Sistemas, 30(1). DOI: 10.13053/cys-30-1-6316"
+    ]
+  },
+  "services": {
+    "eyebrow": "Servicios",
+    "title": "Soporte técnico y desarrollo con una lógica simple: resolver bien antes que prometer de más.",
+    "lead": "Trabajo con equipos, productos o ideas que necesitan criterio de ingeniería, orden en la ejecución y una experiencia final más pulida.",
+    "kicker": "Servicio",
+    "items": [
+      {
+        "title": "Desarrollo técnico para productos basados en IA",
+        "description": "Aterrizo ideas con machine learning o visión computacional en soluciones que puedan desplegarse y mantenerse sin fricción.",
+        "deliverables": [
+          "Diseño técnico inicial y validación de alcance",
+          "Prototipos funcionales y pruebas de concepto",
+          "Integración con backend o flujos existentes"
+        ]
+      },
+      {
+        "title": "Mantenimiento de equipos de cómputo",
+        "description": "Diagnóstico, reparación, actualización y soporte para equipos con enfoque preventivo y continuidad operativa.",
+        "deliverables": [
+          "Mantenimiento preventivo y correctivo",
+          "Optimización de rendimiento y respaldos",
+          "Soporte remoto o presencial según necesidad"
+        ]
+      },
+      {
+        "title": "Backend y APIs para productos en crecimiento",
+        "description": "Diseño servicios, bases de datos y APIs pensados para que el producto evolucione sin perder orden.",
+        "deliverables": [
+          "Arquitectura backend y endpoints",
+          "Persistencia de datos y modelado inicial",
+          "Monitoreo básico y mejora continua"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Si el proyecto requiere criterio técnico y ejecución limpia, conversemos.",
+    "lead": "Estoy disponible para colaboraciones en IA aplicada, backend, optimización de productos y acompañamiento técnico.",
+    "methods": [
+      {
+        "label": "Directo",
+        "title": "Correo electrónico",
+        "description": "Para colaboraciones, propuestas de producto o consultas técnicas concretas.",
+        "link": "mailto:ayrtonarc@gmail.com",
+        "linkText": "ayrtonarc@gmail.com"
+      },
+      {
+        "label": "Repositorios",
+        "title": "GitHub",
+        "description": "Código, experimentos y avances públicos.",
+        "link": "https://github.com/ayrtonarc",
+        "linkText": "GitHub"
+      },
+      {
+        "label": "Networking",
+        "title": "LinkedIn",
+        "description": "Perfil profesional y contacto de networking.",
+        "link": "https://www.linkedin.com/in/ayrton-santosa",
+        "linkText": "LinkedIn"
+      },
+      {
+        "label": "Escritura",
+        "title": "Medium",
+        "description": "Artículos y notas sobre tecnología, producto y desarrollo.",
+        "link": "https://medium.com/@ayrtonsantosc",
+        "linkText": "Medium"
+      },
+      {
+        "label": "Investigación",
+        "title": "Google Scholar",
+        "description": "Publicaciones, citas e índice de investigación académica.",
+        "link": "https://scholar.google.com/citations?user=acVEMW4AAAAJ&hl=es",
+        "linkText": "Google Scholar"
+      },
+      {
+        "label": "Videos",
+        "title": "YouTube",
+        "description": "Contenido en video sobre tecnología, proyectos y desarrollo.",
+        "link": "https://www.youtube.com/@NUC-c7x",
+        "linkText": "YouTube"
+      }
+    ],
+    "asideKicker": "Forma de colaboración",
+    "asideItems": [
+      "Diagnóstico técnico inicial y definición de alcance.",
+      "Propuestas orientadas a valor, no a complejidad gratuita.",
+      "Comunicación clara sobre tiempos, riesgos y siguientes pasos."
+    ],
+    "sendEmail": "Enviar correo"
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img" aria-label="Red abstracta de nodos conectados">
+  <rect width="1600" height="800" fill="#24251f"/>
+
+  <g stroke="#34362e" stroke-width="1">
+    <path d="M100 0V800M300 0V800M500 0V800M700 0V800M900 0V800M1100 0V800M1300 0V800M1500 0V800"/>
+    <path d="M0 100H1600M0 300H1600M0 500H1600M0 700H1600"/>
+  </g>
+
+  <circle cx="360" cy="40" r="200" fill="#3d91b5"/>
+  <circle cx="360" cy="740" r="160" fill="#8e9a7a"/>
+  <circle cx="1270" cy="760" r="230" fill="#d9a441"/>
+  <circle cx="1240" cy="120" r="110" fill="none" stroke="#f4f1e8" stroke-width="16"/>
+  <circle cx="1240" cy="120" r="52" fill="#f4f1e8"/>
+
+  <g fill="none" stroke="#f4f1e8" stroke-opacity=".55" stroke-width="2">
+    <path d="M360 40 L540 210 L800 400 L1080 560 L1270 760"/>
+    <path d="M540 210 L360 740"/>
+    <path d="M1080 560 L1240 120"/>
+    <path d="M800 400 L360 740"/>
+    <path d="M800 400 L1240 120"/>
+  </g>
+
+  <ellipse cx="800" cy="400" rx="360" ry="190" fill="none" stroke="#f4f1e8" stroke-opacity=".22" stroke-width="2" stroke-dasharray="2 12"/>
+
+  <circle cx="540" cy="210" r="26" fill="#d9a441"/>
+  <circle cx="1080" cy="560" r="30" fill="#f4f1e8"/>
+  <circle cx="800" cy="400" r="72" fill="#24251f" stroke="#f4f1e8" stroke-width="3"/>
+  <circle cx="800" cy="400" r="14" fill="#3d91b5"/>
+  <circle cx="650" cy="640" r="16" fill="#3d91b5"/>
+  <circle cx="990" cy="180" r="16" fill="#8e9a7a"/>
+  <circle cx="1150" cy="420" r="10" fill="#f4f1e8"/>
+  <circle cx="470" cy="470" r="10" fill="#d9a441"/>
+
+  <g fill="none" stroke="#f4f1e8" stroke-opacity=".55" stroke-width="2">
+    <path d="M300 60V20H340"/>
+    <path d="M1300 60V20H1260"/>
+    <path d="M300 740V780H340"/>
+    <path d="M1300 740V780H1260"/>
+  </g>
+</svg>
