@@ -54,6 +54,25 @@ test('advances and pauses the featured project carousel', async () => {
     .toHaveAttribute('aria-pressed', 'true');
 });
 
+test('uses solid color blocks for project artwork', async () => {
+  render(<App />);
+
+  const featuredVisual = await screen.findByRole('link', { name: 'Ver proyecto: Neeucom' });
+  expect(featuredVisual).toHaveClass('project-color--blue');
+  expect(featuredVisual.querySelector('img')).toBeNull();
+  expect(document.querySelectorAll('.work-tile img')).toHaveLength(0);
+
+  fireEvent.click(
+    within(screen.getByRole('navigation', { name: 'Navegación principal' }))
+      .getByRole('link', { name: 'Proyectos' })
+  );
+  await screen.findByRole('heading', { name: 'Neeucom', level: 3 });
+
+  const projectVisual = document.querySelector('.project-card__visual');
+  expect(projectVisual).toHaveClass('project-color--blue');
+  expect(projectVisual.querySelector('img')).toBeNull();
+});
+
 test('preserves the main content and contact links on internal pages', async () => {
   render(<App />);
 

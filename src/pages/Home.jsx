@@ -2,17 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './Home.css';
-import neeucomCover from '../assets/images/covers/neeucom.svg';
-import eggClassifierCover from '../assets/images/covers/egg-classifier.svg';
-import fraudDetectionCover from '../assets/images/covers/fraud-detection.svg';
-import trafficSignsCover from '../assets/images/covers/traffic-signs.svg';
-
-const projectCovers = {
-  neeucom: neeucomCover,
-  1: eggClassifierCover,
-  2: fraudDetectionCover,
-  3: trafficSignsCover,
-};
+import { getProjectColor } from '../utils/projectVisuals';
 
 const Home = () => {
   const { t } = useTranslation();
@@ -25,7 +15,7 @@ const Home = () => {
   const collectionCopy = t('home.collection', { returnObjects: true });
   const slides = projects.map((project) => ({
     ...project,
-    cover: projectCovers[String(project.id)],
+    color: getProjectColor(project.id),
   }));
   const currentSlide = slides[activeSlide] || slides[0];
 
@@ -58,19 +48,12 @@ const Home = () => {
 
         <div className="home-cover__frame">
           <a
-            className="home-cover__image-link"
+            className={`home-cover__color-link project-color--${currentSlide.color}`}
             href={currentSlide.url}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${t('home.cover.viewProject')}: ${currentSlide.title}`}
-          >
-            <img
-              className="home-cover__image"
-              src={currentSlide.cover}
-              alt={`${currentSlide.title} — ${currentSlide.description}`}
-              fetchPriority="high"
-            />
-          </a>
+          />
 
           <h1 className="home-cover__wordmark">{t('home.cover.heroName')}</h1>
 
@@ -141,18 +124,12 @@ const Home = () => {
           {projects.map((project, index) => (
             <a
               key={project.id}
-              className={`work-tile${index === 0 ? ' work-tile--featured' : ` work-tile--${index + 1}`}`}
+              className={`work-tile work-tile--color project-color--${getProjectColor(project.id)}${index === 0 ? ' work-tile--featured' : ` work-tile--${index + 1}`}`}
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${collectionCopy.explore}: ${project.title}`}
             >
-              <img
-                src={projectCovers[String(project.id)]}
-                alt=""
-                loading="lazy"
-                className="work-tile__image"
-              />
               <span className="work-tile__number editorial-micro">
                 {String(index + 1).padStart(2, '0')} / {project.category}
               </span>

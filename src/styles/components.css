@@ -1,4 +1,9 @@
 /* ── Project Card ────────────────────────────────── */
+.project-color--blue{--project-color:var(--accent)}
+.project-color--sage{--project-color:var(--project-sage)}
+.project-color--ochre{--project-color:var(--project-ochre)}
+.project-color--slate{--project-color:var(--project-slate)}
+
 .project-card{
   display: grid;
   gap: var(--space-3);
