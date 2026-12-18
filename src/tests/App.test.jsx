@@ -4,6 +4,7 @@ import App from '../App';
 import i18n from '../i18n';
 
 beforeEach(async () => {
+  window.location.hash = '#/';
   await i18n.changeLanguage('es');
 });
 
@@ -75,4 +76,16 @@ test('preserves the main content and contact links on internal pages', async () 
   expect(
     await screen.findByRole('link', { name: /ayrtonarc@gmail.com/ })
   ).toHaveAttribute('href', 'mailto:ayrtonarc@gmail.com');
+});
+
+test('shows a localized not found page for unknown routes', async () => {
+  window.location.hash = '#/ruta-inexistente';
+  render(<App />);
+
+  expect(
+    await screen.findByRole('heading', { name: 'Página no encontrada' })
+  ).toBeInTheDocument();
+
+  expect(screen.getByRole('link', { name: 'Volver al inicio ↗' }))
+    .toHaveAttribute('href', '#/');
 });

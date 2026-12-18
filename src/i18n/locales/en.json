@@ -29,6 +29,11 @@
     "stack": "Stack",
     "value": "Value"
   },
+  "not_found": {
+    "title": "Page not found",
+    "message": "The page you're looking for doesn't exist or was moved. Let's go back to the start.",
+    "back_home": "Back to home"
+  },
   "errorBoundary": {
     "message": "Something went wrong while loading this section.",
     "reload": "Reload"
